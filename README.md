@@ -1,4 +1,4 @@
-# Creative Portfolio
+# Creative
 
 Photography and videography by Sid Dutta.
 
