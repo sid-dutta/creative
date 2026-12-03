@@ -6,7 +6,7 @@ Photography and videography by Sid Dutta.
 
 ## Pages
 
-- **Home:** two film strips that drift slowly. Drag or scroll them, and click a frame to see it large.
+- **Home:** three film strips that drift slowly. Drag or scroll them, and click a frame to see it large.
 - **Photo:** every photo in rows, each one shown whole and uncropped.
 - **Videography:** the films, played in a viewer.
 
