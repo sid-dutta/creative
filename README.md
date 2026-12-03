@@ -2,7 +2,7 @@
 
 Photography and videography by Sid Dutta.
 
-**Live site: https://sid-dutta.github.io/creative-portfolio/**
+**Live site: https://sid-dutta.github.io/creative/**
 
 ## Pages
 
