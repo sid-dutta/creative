@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Videography, Sid Dutta</title>
+  <meta name="description" content="Video work by Sid Dutta.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='6' width='28' height='20' rx='3' fill='%231E2A32'/%3E%3Cg fill='%23E9EEF0'%3E%3Crect x='6' y='9' width='4' height='3' rx='1'/%3E%3Crect x='14' y='9' width='4' height='3' rx='1'/%3E%3Crect x='22' y='9' width='4' height='3' rx='1'/%3E%3Crect x='6' y='20' width='4' height='3' rx='1'/%3E%3Crect x='14' y='20' width='4' height='3' rx='1'/%3E%3Crect x='22' y='20' width='4' height='3' rx='1'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="index.html">Home</a>
+  <a href="photo.html">Photo</a>
+  <a href="videography.html" aria-current="page">Videography</a>
+</nav>
+
+<header class="top">
+  <div>
+    <h1>Sid Dutta</h1>
+    <p class="role">Photography and video</p>
+  </div>
+  <p class="note">Click a frame to play it.</p>
+</header>
+
+<main class="sheet">
+
+  <section class="roll" aria-labelledby="roll-films">
+    <h2 id="roll-films">Films</h2>
+
+    <div class="film-row">
+      <div class="strip still">
+        <ul class="track">
+          <li class="frame video">
+            <button class="frame-btn" data-video="videos/static-shots.mp4" data-caption="The beauty of Static Shots, feat. Georgia Tech">
+              <img src="images/thumbs/static-shots.jpg" alt="A yellow tent and a small crowd on Georgia Tech's campus on a sunny afternoon" width="750" height="1333" style="object-position: 50% 50%; scale: 1.2">
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div class="film-text">
+        <h3>The beauty of Static Shots</h3>
+        <p>A vertical film of Georgia Tech's campus.</p>
+      </div>
+    </div>
+
+    <div class="film-row">
+      <div class="strip still">
+        <ul class="track">
+          <li class="frame video">
+            <button class="frame-btn" data-video="videos/infinite-harmony.mp4" data-caption="GT Infinite Harmony, fall concert video">
+              <img src="images/thumbs/infinite-harmony.jpg" alt="A group of singers in black holding microphones on a stage with a dark blue curtain" width="1000" height="562">
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div class="film-text">
+        <h3>GT Infinite Harmony</h3>
+        <p>Fall concert video.</p>
+      </div>
+    </div>
+
+    <div class="film-row">
+      <div class="strip still">
+        <ul class="track">
+          <li class="frame video">
+            <button class="frame-btn" data-video="videos/atlanta-day-night.mp4" data-caption="Parallel of Atlanta skyline day/night">
+              <img src="images/thumbs/atlanta-day-night.jpg" alt="The Atlanta skyline above a busy highway, split into alternating day and night slivers" width="1000" height="562">
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div class="film-text">
+        <h3>Parallel of Atlanta skyline day/night</h3>
+        <p>Atlanta's skyline from day to night.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<dialog id="lightbox" aria-label="Video player">
+  <figure>
+    <img id="lb-img" alt="" hidden>
+    <video id="lb-video" controls playsinline preload="metadata" hidden></video>
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button class="lb-btn lb-prev" aria-label="Previous">&#8592;</button>
+  <button class="lb-btn lb-next" aria-label="Next">&#8594;</button>
+  <button class="lb-btn lb-close" aria-label="Close">&#10005;</button>
+</dialog>
+
+<script src="script.js?v=9"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sid Dutta, photo and video</title>
+  <meta name="description" content="Photography and video by Sid Dutta.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='6' width='28' height='20' rx='3' fill='%231E2A32'/%3E%3Cg fill='%23E9EEF0'%3E%3Crect x='6' y='9' width='4' height='3' rx='1'/%3E%3Crect x='14' y='9' width='4' height='3' rx='1'/%3E%3Crect x='22' y='9' width='4' height='3' rx='1'/%3E%3Crect x='6' y='20' width='4' height='3' rx='1'/%3E%3Crect x='14' y='20' width='4' height='3' rx='1'/%3E%3Crect x='22' y='20' width='4' height='3' rx='1'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="index.html" aria-current="page">Home</a>
+  <a href="photo.html">Photo</a>
+  <a href="videography.html">Videography</a>
+</nav>
+
+<header class="top">
+  <div>
+    <h1>Sid Dutta</h1>
+    <p class="role">Photography and video</p>
+  </div>
+  <p class="note">Drag or scroll the film to move it. Click any frame to see it large.</p>
+</header>
+
+<main class="sheet">
+
+  <section class="roll" aria-labelledby="roll-outdoors">
+    <h2 id="roll-outdoors">Outdoors</h2>
+    <div class="strip">
+      <ul class="track">
+        <li class="frame">
+          <button class="frame-btn" data-full="images/bee.jpg" data-caption="Bee on a flower">
+            <img src="images/thumbs/bee.jpg" alt="A dark bee on a purple flower against a glowing green background" width="1000" height="667">
+          </button>
+        </li>
+        <li class="frame">
+          <button class="frame-btn" data-full="images/dock.jpg" data-caption="Wooden dock under heavy clouds">
+            <img src="images/thumbs/dock.jpg" alt="A weathered wooden dock reaching into green water under a dark cloudy sky" width="750" height="1000" style="object-position: 50% 55%">
+          </button>
+        </li>
+        <li class="frame">
+          <button class="frame-btn" data-full="images/squirrel.jpg" data-caption="Squirrel behind a tree">
+            <img src="images/thumbs/squirrel.jpg" alt="A squirrel peeking around the base of a large tree" width="1000" height="766">
+          </button>
+        </li>
+        <li class="frame">
+          <button class="frame-btn" data-full="images/pitcher-plants.jpg" data-caption="Pitcher plants">
+            <img src="images/thumbs/pitcher-plants.jpg" alt="Two red pitcher plants with a fly on the rim of one" width="750" height="1000" style="object-position: 50% 30%">
+          </button>
+        </li>
+        <li class="frame">
+          <button class="frame-btn" data-full="images/cat.jpg" data-caption="Cat resting in the shade">
+            <img src="images/thumbs/cat.jpg" alt="An orange cat curled up with its eyes closed in a patch of light" width="1000" height="738">
+          </button>
+        </li>
+        <li class="frame">
+          <button class="frame-btn" data-full="images/dragon-dog.jpg" data-caption="Dog in a dragon costume">
+            <img src="images/thumbs/dragon-dog.jpg" alt="A golden dog wearing a shiny purple dragon hat and cape" width="1000" height="667">
+          </button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="roll" aria-labelledby="roll-city">
+    <h2 id="roll-city">Cars and the city</h2>
+    <div class="strip reverse">
+      <ul class="track">
+        <li class="frame">
+          <button class="frame-btn" data-full="images/ponce-city-market.jpg" data-caption="Ponce City Market, Atlanta">
+            <img src="images/thumbs/ponce-city-market.jpg" alt="The red Ponce City Market rooftop sign against a teal sky" width="1000" height="667">
+          </button>
+        </li>
+        <li class="frame">
+          <button class="frame-btn" data-full="images/lamborghini.jpg" data-caption="Lamborghini Huracán at night">
+            <img src="images/thumbs/lamborghini.jpg" alt="The front of a white Lamborghini in the dark, in sepia black and white" width="1000" height="667">
+          </button>
+        </li>
+        <li class="frame">
+          <button class="frame-btn" data-full="images/cayman.jpg" data-caption="Porsche Cayman in a parking lot">
+            <img src="images/thumbs/cayman.jpg" alt="A black Porsche Cayman seen from the side in front of green trees" width="1000" height="667">
+          </button>
+        </li>
+        <li class="frame">
+          <button class="frame-btn" data-full="images/porsche-hood.jpg" data-caption="Porsche hood stripes, black and white">
+            <img src="images/thumbs/porsche-hood.jpg" alt="Black and white close-up of a Porsche headlight and hood stripes" width="750" height="1000" style="object-position: 50% 35%">
+          </button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+
+<dialog id="lightbox" aria-label="Photo viewer">
+  <figure>
+    <img id="lb-img" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button class="lb-btn lb-prev" aria-label="Previous photo">&#8592;</button>
+  <button class="lb-btn lb-next" aria-label="Next photo">&#8594;</button>
+  <button class="lb-btn lb-close" aria-label="Close">&#10005;</button>
+</dialog>
+
+<script src="script.js?v=7"></script>
+</body>
+</html>
